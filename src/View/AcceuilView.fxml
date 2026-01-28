@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXButton?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.Pane?>
+
+<AnchorPane id="AnchorPane" prefHeight="652.0" prefWidth="674.0"
+            xmlns="http://javafx.com/javafx/8.0.171"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="Controller.AcceuilController">
+   <children>
+
+      <!-- Remplacez le chemin d'image ci-dessous par un chemin valide -->
+      <ImageView fitHeight="26.0" fitWidth="26.0" layoutX="194.0" layoutY="431.0">
+         <image>
+            <Image url="@/image/images1.png" />
+         </image>
+      </ImageView>
+
+      <Pane layoutX="20.0" layoutY="22.0" prefHeight="56.0" prefWidth="183.0">
+         <children>
+            <Label layoutX="72.0" layoutY="14.0" text="HOTELAPPS" />
+            <Label layoutX="72.0" layoutY="35.0" text="Gestion Réservation" />
+         </children>
+      </Pane>
+
+      <Label layoutX="52.0" layoutY="136.0" text="Gestion Hôtel" />
+      <Label layoutX="74.0" layoutY="170.0" text="Notre objectif est la bonne gestion de votre hôtel" />
+      <Label layoutX="75.0" layoutY="196.0" text="Ceci en alliant rapidité et efficacité" />
+      <Label layoutX="176.0" layoutY="281.0" text="Vous recherchez un logiciel pour bien gérer votre hôtel ?" />
+      <Label layoutX="78.0" layoutY="309.0" text="Problèmes de gestion des réservations ? HOTELAPPS est la solution !" />
+      <Label layoutX="111.0" layoutY="336.0" text="Nous vous proposons une solution complète pour vous aider à piloter votre entreprise." />
+      <Label layoutX="230.0" layoutY="435.0" text="FONCTIONNALITÉS DU LOGICIEL D'HÔTEL" />
+
+      <BorderPane layoutX="41.0" layoutY="495.0" prefHeight="83.0" prefWidth="575.0">
+         <left>
+            <JFXButton fx:id="gescham" onAction="#gererchambre" text="GESTION DES CHAMBRES" BorderPane.alignment="CENTER" />
+         </left>
+         <top>
+            <JFXButton fx:id="gessal" onAction="#gerersalle" text="GESTION DES SALLES D'ÉVÉNEMENTS" BorderPane.alignment="CENTER" />
+         </top>
+         <right>
+            <JFXButton fx:id="gescli" onAction="#gererclient" text="GESTION DES CLIENTS" BorderPane.alignment="CENTER" />
+         </right>
+      </BorderPane>
+
+   </children>
+</AnchorPane>

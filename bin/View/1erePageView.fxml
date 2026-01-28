@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXButton?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controller.Page1Controller">
+   <children>
+      <ImageView fitHeight="131.0" fitWidth="177.0" layoutX="436.0" layoutY="4.0">
+         <image>
+            <Image url="@../../../../../Downloads/images1.png" />
+         </image>
+      </ImageView>
+      <Label layoutX="175.0" layoutY="70.0" text="HOTELAPPS" textFill="#d34848">
+         <font>
+            <Font name="Times New Roman Bold" size="30.0" />
+         </font></Label>
+      <Label layoutX="115.0" layoutY="168.0" text="Bienvenu sur l'application qui vous permettra " textFill="#25bf1a">
+         <font>
+            <Font name="Times New Roman" size="20.0" />
+         </font></Label>
+      <Label layoutX="175.0" layoutY="200.0" text="de bien gérer vos resevations" textFill="#e8040c">
+         <font>
+            <Font name="Times New Roman" size="20.0" />
+         </font></Label>
+      <Label layoutX="203.0" layoutY="231.0" text=" au sein de votre hotel" textFill="#e8e409">
+         <font>
+            <Font name="Times New Roman" size="20.0" />
+         </font></Label>
+      <JFXButton fx:id="admin" layoutX="192.0" layoutY="288.0" onAction="#identifier" text="Veillez vous identifier" textFill="#3412e1">
+         <font>
+            <Font name="Times New Roman" size="20.0" />
+         </font></JFXButton>
+   </children>
+</AnchorPane>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXButton?>
+<?import com.jfoenix.controls.JFXPasswordField?>
+<?import com.jfoenix.controls.JFXRadioButton?>
+<?import com.jfoenix.controls.JFXTextField?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ToggleGroup?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane id="AnchorPane" prefHeight="290.0" prefWidth="332.0" xmlns="http://javafx.com/javafx/8.0.171" xmlns:fx="http://javafx.com/fxml/1" fx:controller="Controller.AuthentificationController">
+   <children>
+      <Label layoutX="104.0" layoutY="24.0" text="IDENTIFIEZ-VOUS" />
+      <Label layoutX="29.0" layoutY="70.0" text="Nom" />
+      <Label layoutX="29.0" layoutY="118.0" text="Mot de passe" />
+      <Label layoutX="29.0" layoutY="171.0" text="Role" />
+      <JFXRadioButton fx:id="recep" layoutX="113.0" layoutY="171.0" text="receptionniste">
+         <toggleGroup>
+            <ToggleGroup fx:id="role" />
+         </toggleGroup></JFXRadioButton>
+      <JFXRadioButton fx:id="resp" layoutX="226.0" layoutY="171.0" text="responsable" toggleGroup="$role" />
+      <JFXButton fx:id="retour" layoutX="75.0" layoutY="234.0" onAction="#back" text="Retour" />
+      <JFXButton fx:id="connect" layoutX="212.0" layoutY="234.0" onAction="#connecter" text="Connexion" />
+      <JFXTextField fx:id="nom" layoutX="126.0" layoutY="58.0" prefHeight="25.0" prefWidth="172.0" />
+      <JFXPasswordField fx:id="mdp" layoutX="126.0" layoutY="106.0" prefHeight="25.0" prefWidth="172.0" />
+   </children>
+</AnchorPane>
